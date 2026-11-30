@@ -1,0 +1,14 @@
+/* サイト共通の上部メニュー（HISTORY / DIGITAL ARCHIVE / CONTACT） */
+.gnav{background:#fff;border-bottom:1px solid #eee6dc}
+.gnav nav{max-width:824px;margin:0 auto;padding:0 16px;display:flex;justify-content:center;gap:clamp(18px,6vw,56px)}
+.gnav a{display:block;padding:15px 2px 13px;font:600 12px/1.2 "Yu Gothic","Noto Sans JP",sans-serif;letter-spacing:.22em;color:#6b5d52;text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}
+.gnav a:hover{color:#8a5a3b}
+.gnav a.on{color:#5a3a26;border-bottom-color:#8a5a3b}
+/* ロゴはメニューの上（2026-11-30） */
+.toplogo{background:#fff;padding:28px 16px 14px;text-align:center}
+.toplogo img{width:300px;max-width:72%;margin:0 auto;display:block}
+@media (max-width:720px){.toplogo{padding:20px 16px 10px}.toplogo img{max-width:43%}}
+@media (max-width:420px){
+  .gnav nav{gap:14px;padding:0 10px}
+  .gnav a{font-size:10.5px;letter-spacing:.14em}
+}
